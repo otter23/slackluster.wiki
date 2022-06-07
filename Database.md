@@ -31,7 +31,7 @@ table Users {
   hashedPassword varcharacter [not null] //255
   username varcharacter [not null, unique] //30
   title varcharacter [null] //100
-  onlineStatus boolean [not null]
+  onlineStatus boolean [not null] //default true
   imageUrl text [null]
 }
 
@@ -75,7 +75,7 @@ Ref: "Messages"."threadId" > "Threads"."id"
 
 table Groups {
   id serial [pk]
-  creatorId varcharacter [not null, unique]
+  creatorId integer [not null]
 }
 
 Ref: "Groups"."creatorId" > "Users"."id"
@@ -92,7 +92,7 @@ Ref: "Groups"."id" < "UsersGroups"."groupId"
 
 table Threads {
   id serial [pk]
-  creatorId varcharacter [not null, unique]
+  creatorId integer [not null]
 }
 
 Ref: "Threads"."creatorId" > "Users"."id"
