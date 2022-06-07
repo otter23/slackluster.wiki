@@ -136,16 +136,19 @@
         -   [ ] At the bottom of the list of messages there is a place i can submit a message to post
 
 
-## Create/Update Channels
+## Create Channels
 
--   As a logged in User I can add a channel and update it's name, topic, and description...
-    - so I can customize the channel to fit my and other user's needs
+-   As a logged in User I can add a channel...
+    - so I can organize a group of user's around a particular topic
 
 -   Acceptance Criteria:
-    -   [ ] Under the channel list header, thee is a "+ Add channel" button
-    -   [ ] When clicked a form/modal pops up asking for required Channel creation information (Artist name, location, image)
-    -   [ ] As a logged in User, I can click an 'edit channel' button
-    -   [ ] The 'edit channel' button will display a form/modal where I can update channel details (name, location, image, bio)
+    -   [ ] Under the channel list header, there is a "+ Add channel" button
+    -   [ ] When clicked a form/modal pops up asking for required Channel creation information (name, topic, and description)
+      - [ ] Upon submission, if invalid data is submitted, errors should be displayed for the user.
+      - [ ] Upon submission, if valid data is submitted, the form should be hidden 
+        - [ ] The new channel is displayed in the channel list and the channel's empty contents is displayed in the main container
+        - [ ] This update happens instantly for all user views without reloading the page.
+      - [ ] Channels do not allow unauthorized Users to edit them, only the creator/owner 
 
 ## Update Channels
 
