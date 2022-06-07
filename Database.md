@@ -1,6 +1,27 @@
 ![slackluster](https://user-images.githubusercontent.com/8154112/172444746-696c354f-71cc-464e-b83c-f1bc82b78df3.png)
-
 https://dbdiagram.io/d/629f765854ce263527798b2f
+
+```
+npx sequelize model:generate --name User --attributes email:string,hashedPassword:string,username:string,title:string,onlineStatus:boolean,imageUrl:text
+npx sequelize model:generate --name Channels --attributes ownerId:integer,name:string,topic:string,description:string,private:boolean
+npx sequelize model:generate --name Groups --attributes creatorId:integer
+npx sequelize model:generate --name Threads --attributes messageId:integer
+npx sequelize model:generate --name Messages --attributes ownerId:integer,channelId:integer,groupId:integer,threadId:integer,content:text
+npx sequelize model:generate --name UserChannels --attributes userId:integer,imageId:integer,comment:text
+npx sequelize model:generate --name UserGroups --attributes userId:integer,imageId:integer,comment:text
+
+npx dotenv sequelize db:migrate
+
+npx sequelize seed:generate --name user-data &&
+npx sequelize seed:generate --name channel-data &&
+npx sequelize seed:generate --name group-data &&
+npx sequelize seed:generate --name message-data &&
+npx sequelize seed:generate --name usersChannels-data
+npx sequelize seed:generate --name usersGroups-data
+
+npx dotenv sequelize db:seed:all
+```
+
 
 Note all tables have: createdAt updatedAt
 ```
