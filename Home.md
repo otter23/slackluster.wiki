@@ -1,10 +1,10 @@
-## Welcome to the Flack wiki!
+## Welcome to the Slackluster wiki!
 
-Flack is a full-stack web application clone of slack.com. Flack allows users to create and join channels and interact with other users in a live chat in channels they have subscribed to.  In the future users will be able to send direct messages to other users or groups of other users.
+Slackluster is a full-stack web application clone of slack.com. Flack allows users to create and join channels and interact with other users in a live chat in channels they have subscribed to.  In the future users will be able to send direct messages to other users or groups of other users.
 
 ## [[Database|https://github.com/otter23/slackluster/wiki/Database-Schema]]
 
-- Schema diagram for the Flack database
+- Schema diagram for the Slackluster database
 
 ## [[Feature List|https://github.com/otter23/slackluster/wiki/Feature-List]]
 
