@@ -1,5 +1,4 @@
-![slackluster](https://user-images.githubusercontent.com/8154112/172444746-696c354f-71cc-464e-b83c-f1bc82b78df3.png)
-https://dbdiagram.io/d/629f765854ce263527798b2f
+![slackluster](https://user-images.githubusercontent.com/8154112/172482321-db96a007-ec42-443c-99d5-77db1cea59ca.png)
 
 ```
 npx sequelize model:generate --name User --attributes email:string,hashedPassword:string,username:string,title:string,onlineStatus:boolean,imageUrl:text
@@ -70,7 +69,7 @@ table Messages {
 Ref: "Messages"."ownerId" > "Users"."id"
 Ref: "Messages"."channelId" > "Channels"."id"
 Ref: "Messages"."groupId" > "Groups"."id"
-Ref: "Messages"."threadId" > "Messages"."id"
+Ref: "Messages"."threadId" > "Threads"."id"
 
 
 table Groups {
@@ -90,5 +89,10 @@ table UsersGroups {
 Ref: "Users"."id" < "UsersGroups"."userId"
 Ref: "Groups"."id" < "UsersGroups"."groupId"
 
+table Threads {
+  id serial [pk]
+  creatorId varcharacter [not null, unique]
+}
 
+Ref: "Threads"."creatorId" > "Users"."id"
 ```
