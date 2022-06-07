@@ -64,7 +64,7 @@ table Messages {
   channelId integer [null]
   groupId integer [null]
   threadId integer [null]
-  content text [null]
+  content text [not null]
 }
 
 Ref: "Messages"."ownerId" > "Users"."id"
