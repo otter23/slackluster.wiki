@@ -3,7 +3,7 @@
 ## Hosting on Heroku
 
 ## Splash Page
-* site title and description with images and logo
+* Site title and description with images and logo
 * Elements on the page that can be used to login / create an account.
 * About Links to developer's GitHub and LinkedIn profiles. 
 
