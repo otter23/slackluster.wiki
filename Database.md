@@ -32,7 +32,7 @@ table Users {
   username varcharacter [not null, unique] //30
   title varcharacter [null] //100
   onlineStatus boolean [not null]
-  imageUrl varcharacter [null]
+  imageUrl text [null]
 }
 
 
