@@ -1,4 +1,4 @@
-![slackluster](https://user-images.githubusercontent.com/8154112/172436976-94a72131-97f6-4aac-b11e-9adace6000d9.png)
+![slackluster](https://user-images.githubusercontent.com/8154112/172444746-696c354f-71cc-464e-b83c-f1bc82b78df3.png)
 
 https://dbdiagram.io/d/629f765854ce263527798b2f
 
@@ -31,7 +31,6 @@ table UsersChannels {
   id serial [pk]
   userId integer [not null]
   channelId integer [not null]
-  hidden boolean [not null] //default false
 }
 
 Ref: "Users"."id" < "UsersChannels"."userId"
@@ -55,8 +54,10 @@ Ref: "Messages"."threadId" > "Messages"."id"
 
 table Groups {
   id serial [pk]
-  ownerId varcharacter [not null, unique]
+  creatorId varcharacter [not null, unique]
 }
+
+Ref: "Groups"."creatorId" > "Users"."id"
 
 table UsersGroups {
   id serial [pk]
@@ -67,4 +68,6 @@ table UsersGroups {
 
 Ref: "Users"."id" < "UsersGroups"."userId"
 Ref: "Groups"."id" < "UsersGroups"."groupId"
+
+
 ```
