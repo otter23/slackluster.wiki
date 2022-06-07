@@ -23,7 +23,6 @@ table Channels {
   topic varcharacter [null] //250
   description varcharacter [null] //250
   isPrivate boolean [not null] //default false
-
 }
 Ref: "Channels"."ownerId" > "Users"."id"
 
@@ -33,7 +32,6 @@ table UsersChannels {
   userId integer [not null]
   channelId integer [not null]
 }
-
 Ref: "Users"."id" < "UsersChannels"."userId"
 Ref: "Channels"."id" < "UsersChannels"."channelId"
 
@@ -46,7 +44,6 @@ table Messages {
   threadId integer [null]
   content text [not null]
 }
-
 Ref: "Messages"."ownerId" > "Users"."id"
 Ref: "Messages"."channelId" > "Channels"."id"
 Ref: "Messages"."groupId" > "Groups"."id"
@@ -57,7 +54,6 @@ table Groups {
   id serial [pk]
   creatorId integer [not null]
 }
-
 Ref: "Groups"."creatorId" > "Users"."id"
 
 table UsersGroups {
@@ -66,7 +62,6 @@ table UsersGroups {
   groupId integer [not null]
   hidden boolean [not null] //default false
 }
-
 Ref: "Users"."id" < "UsersGroups"."userId"
 Ref: "Groups"."id" < "UsersGroups"."groupId"
 
@@ -74,6 +69,5 @@ table Threads {
   id serial [pk]
   creatorId integer [not null]
 }
-
 Ref: "Threads"."creatorId" > "Users"."id"
 ```
