@@ -2,6 +2,8 @@
 
 Slackluster is a full-stack web application clone of slack.com. Slackluster allows users to create and join channels and interact with other users in a live chat in the ch
 
+
+
 ## [Database](https://github.com/otter23/slackluster/wiki/2)-Database-Schema)
 
 - Schema diagram for the Slackluster database
