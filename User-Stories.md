@@ -155,14 +155,14 @@
 -   Acceptance Criteria:
    - When I hover over a channel I created:
     - [ ] A edit icon button appears 
-      - [ ] When clicked, a pre-populated form/modal appears.
-      - [ ] The form has a "Cancel" and "Save" button
-        - [ ] When "Cancel" is clicked, the message appears in the channel container unchanged
+      - [ ] When clicked, a pre-populated form/modal appears displaying the channel's details.
+      - [ ] The form has a "Cancel" and "Submit" button
+        - [ ] When "Cancel" is clicked, the modal is closed and channel's details are unchanged
         - [ ] When I click "Save" the form is submitted 
       - [ ] Upon submission, if invalid data is submitted, errors should be displayed for the user.
-      - [ ] Upon submission, if valid data is submitted, the form should be hidden, and the updated message appears in the channel container 
-        - [ ] The message is updated instantly for all user views without reloading the page.
-      - [ ] Messages do not allow unauthorized Users to edit them 
+      - [ ] Upon submission, if valid data is submitted, the form should be hidden 
+        - [ ] The channel details are updated instantly for all user views without reloading the page.
+      - [ ] Channels do not allow unauthorized Users to edit them, only the creator/owner 
 
 
 ## Delete Channels
