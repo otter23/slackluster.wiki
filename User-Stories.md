@@ -198,7 +198,7 @@
   - so that I can make changes to my message as desired
 
 - Acceptance Criteria:
-  - when i hover over a message i created:
+  - When I hover over a message I created:
     - [ ] A edit icon button appears 
       - [ ] When clicked, the message is replaced with a pre-populated form with the message contents.
       - [ ] The form has a "Cancel" and "Save" button
@@ -206,97 +206,22 @@
         - [ ] When I click "Save" the form is submitted 
       - [ ] Upon submission, if invalid data is submitted, errors should be displayed for the user.
       - [ ] Upon submission, if valid data is submitted, the form should be hidden, and the updated message appears in the channel container 
-        - [ ] The message is updated for all user views without reloading the page.
+        - [ ] The message is updated instantly for all user views without reloading the page.
       - [ ] Messages do not allow unauthorized Users to edit them 
 
 ## Delete Messages
 
-- As a logged in User, I can delete my own Album...
+- As a logged in User, I can delete my own Message...
 
-  - so that I can remove my own content if I decide I'd like to
+  - so that I can remove my own content if I decide it is no longer relevant
 
 - Acceptance Criteria:
-  - On an album page I created, which is situated in my artist's page main inner container:
-    - [ ] Each album should have a delete button at the bottom of the album, if they created the album.
-      - [ ] Albums created by different Artists do not show a delete button
+  - When I hover over a message I created:
+    - [ ] A delete icon button appears 
+      - [ ] Messages created by other Users do not show a delete button
+      - [ ] When clicked, a form/modal pops up ted form with the message contents.
     - [ ] After clicking delete, a pop-up form with "Cancel" and "Delete" buttons.
-    - [ ] After clicking the "Cancel" button, the form closes, and the album is still in place.
-    - [ ] After clicking the "Delete" button, the form closes, and the album is deleted, the Artist is redirected to their artist page
-  - [ ] Albums created by different Artists do not allow unauthorized Users to delete it
-
-
-
-
-# 3) Song Player
-
-## Play Song
-
--   As a User, I want to be able to select a song and have it play in the provided song player...
-
-    -   so that I can listen to a song on a album
-    
--   As a user, if I select another song while a song is currently playing in the song player, I want the old song to stop, and the new song to begin playing...
-
-    -   so that I can easily switch between songs I want to listen to
-
--   Acceptance Criteria:
-    -   [ ] The song player should be at the top of the album page.
-    -   [ ] The song player should display the name of the song as well as basic information about the song.
-    -   [ ] If no song is playing, the player should still be visible, just empty.
-
-# 4) Songs
-
-## Create Songs
-
-- As an Artist I can upload a song and add it to an existing album...
-  - so I can add content for my fans to enjoy on my artist page
-
-- Acceptance Criteria:
-
-  - [ ] On a artist page, there should be a button for adding song that has label "Add song"
-  - [ ] When I click on "Add song" button, a form pops for adding a new song
-  - [ ] In the form:
-    - [ ] There are the following fields: name, link, track number, drag drop list
-    - [ ] There should be input for name
-    - [ ] There should be input field for link for song
-    - [ ] There should be "Cancel" button to close out the Add song form
-    - [ ] There should be 'Submit' button to submit form to Add song on artist page
-
-## Read Songs
-- As a User I can play a song on an album page...
-  - Artist: so I can see how my music will sound to fans as well as checkout other artists music
-  - Fan: so I can checkout an artist's music and decide whether I want to purchase it
-
-- Acceptance Criteria:
-
-  - [ ] On a artist page, there should be a music player which will have many buttons
-  - [ ] When I click on play button that particular song will be play
-  - [ ] When I click on pause button that song will stop
-  - [ ] When I click on next button that will play next song
-
-
-## Update Songs
-- As an artist I can update the details of a song I own...
-  - so I can validate my song details
-
-- Acceptance Criteria:
-
-  - [ ] On a artist page, there should be a button for updating song that has label "Update song"
-  - [ ] When I click on "edit song" button, a form pops for updating a song
-  - [ ] In the form:
-    - [ ] There should be input for name for updating
-    - [ ] There should be input field for link for updating song link
-    - [ ] There should be "Cancel" button to close out the edit song form, clicking outside the form also closes the form
-    - [ ] There should be 'Submit' button to submit form to Update song on artist page
-
-## Delete Songs
-- As a artist I can Delete my song...
-  - so I can control what content is available on a album page
-
-- Acceptance Criteria:
-  - [ ] On a artist page, there should be a button for deleting song that has label "Delete song"
-  - [ ] When I click on "Delete song" button, a form pops for deleting that song
-  - [ ] In the form:
-    - [ ] There should be warning about "permanently deleting song"
-    - [ ] There should be "Cancel" button to close out the Delete song form
-    - [ ] There should be 'Delete' button to Delete song from Album
+    - [ ] After clicking the "Cancel" button, the form closes, and the message is still in place.
+    - [ ] After clicking the "Delete" button, the form closes, and the Message is deleted from the display
+        - [ ] The channel display is updated instantly for all user views without reloading the page.
+  - [ ] Messages created by different Artists do not allow unauthorized Users to delete it
