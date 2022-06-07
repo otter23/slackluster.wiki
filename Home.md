@@ -15,5 +15,4 @@ Slackluster is a full-stack web application clone of slack.com. Slackluster allo
 
 ## [[User Stories|https://github.com/otter23/slackluster/wiki/3)-User-Stories]]
 
-- Descriptions of how users will interact with the application along with acceptance criteria
-
+- Descriptions of how users will interact with the application along with acceptance criteria to fulfill the User Story
