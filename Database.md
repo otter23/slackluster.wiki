@@ -11,7 +11,7 @@ npx sequelize model:generate --name UserGroups --attributes userId:integer,group
 
 npx dotenv sequelize db:migrate
 
-npx sequelize seed:generate --name user-data &&
+npx sequelize seed:generate --name demo-user-data &&
 npx sequelize seed:generate --name channel-data &&
 npx sequelize seed:generate --name group-data &&
 npx sequelize seed:generate --name message-data &&
