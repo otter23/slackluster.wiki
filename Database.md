@@ -2,7 +2,7 @@
 
 ```
 npx sequelize model:generate --name User --attributes email:string,hashedPassword:string,username:string,title:string,onlineStatus:boolean,imageUrl:text
-npx sequelize model:generate --name Channels --attributes ownerId:integer,name:string,topic:string,description:string,private:boolean
+npx sequelize model:generate --name Channels --attributes ownerId:integer,name:string,topic:string,description:string,isPrivate:boolean
 npx sequelize model:generate --name Groups --attributes creatorId:integer
 npx sequelize model:generate --name Threads --attributes creatorId:integer
 npx sequelize model:generate --name Messages --attributes ownerId:integer,channelId:integer,groupId:integer,threadId:integer,content:text
@@ -39,10 +39,10 @@ table Users {
 table Channels {
   id serial [pk]
   ownerId integer [not null]
-  name varcharacter [not null, unique] //100
-  topic varcharacter [null] //100
-  description varcharacter [null] //255
-  private boolean [not null] //default false
+  name varcharacter [not null, unique] //80 no: spaces, periods, or most punctuation. just - or _
+  topic varcharacter [null] //250
+  description varcharacter [null] //250
+  isPrivate boolean [not null] //default false
 
 }
 Ref: "Channels"."ownerId" > "Users"."id"
