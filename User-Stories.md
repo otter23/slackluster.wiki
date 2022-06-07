@@ -1,6 +1,6 @@
 # User Stories
 
-# 1) Required: Authentication & Setup
+# Authentication & Setup
 
 ### Replace default README File
 
@@ -123,7 +123,7 @@
 -   Acceptance Criteria:
     -   [ ] Sign up and Login forms have been styled appropriately.
 
-# 2) MAin App
+# Main App
 
 ## Read Channels
 
@@ -165,60 +165,53 @@
 
 
 
-# 3) Albums
+# 3) Messages
 
-## Create Albums
+## Create Messages
 
-- As a logged in Artist I can create a new album...
+- As a logged in User I can send a new message in a channel of my choice...
 
-  - so that I can host my new music on the website for Fans to explore
-
-- Acceptance Criteria:
-  - [ ] On my artist page, there should be a button at the top before all the Albums that says 'Create a New Album'
-  - [ ] When I click this button, a form pops up for creating a new album.
-  - [ ] In the form:
-    - [ ] There should be a Title, Description and imageUrl field
-    - [ ] There should be a "Cancel" button to close out the Create New Album form
-    - [ ] The Artist should be able to click outside of the form to close the form, without submitting any inputted data, this should reset the form
-    - [ ] The form should clearly indicate what information is necessary.
-    - [ ] If the form is submitted with invalid data, the form should be rendered again with any error messages displayed and fields pre-populated with any data that was submitted.
-    - [ ] If the form is submitted with valid data, the form disappears, and the Artist is redirected to the newly created Album page without refreshing
-
-
-## Read Albums
-
-- As a User (logged in or logged out) on an album page I can view and play all of the songs for a specific album...
-
-  - Fan: so I can make informed decision whether I want to purchase the album or support the artist
-  - Artist: so I can see how my album page will look and sound to other users
+  - so that I can communicate with other user's on the app
 
 - Acceptance Criteria:
-  - On an Album page, which is situated in the Artist's page main inner container:
-    - [ ] There is an album title and the artist's name, to the right is the album artwork
-    - [ ] Below that is a music track player
-    - [ ] Under that, there is a list of tracks on the album
-    - [ ] Each track has a play button that will update the song player
-    - [ ] The tracks are listed in album order decided by the artist
+  - [ ] In the channel, there should be an input at the bottom that says 'Jot something down'
+  - [ ] When I type a message and click the send button or hit enter .
+    - [ ] If the input is submitted with invalid data, a notification will show me the error messages
+    - [ ] If the input is submitted with valid data, the message appears above in the main channel display
 
+## Read Messages
 
-## Update Albums
+- As a logged in User in the main app I can view all my messages in a specific channel...
 
-- As a logged in Artist, I can edit an Album I created...
-
-  - so that I can make changes to my Albums as desired
+  - So I can review what I wrote and respond to other users 
 
 - Acceptance Criteria:
-  - On an album page I created, which is situated in my artist's page main inner container:
-    - [ ] There should be a button to edit that album's title and description
-      - [ ] When clicked, the edit button should reveal a pop-up form pre-populated with album info with a "Cancel" and "Submit" button
-      - [ ] The user should be able to click outside of the form to close the form, without submitting any inputted data.
-      - [ ] Upon submission, if invalid data is submitted, errors should be displayed for user.
-      - [ ] Upon submission, if valid data is submitted, form should close and album should be updated with new data without reloading the page.
-  - [ ] Albums created by different Artists do not allow unauthorized Users to edit albums or add songs
+  - On the main page:
+    - [ ] There is a container to the right of the channel list that displays all the messages in a channel
+    - [ ] Below that is a the submit message form
 
-## Delete Albums
 
-- As a logged in Artist, I can delete my own Album...
+## Update Messages
+
+- As a logged in User, I can edit a message I created...
+
+  - so that I can make changes to my message as desired
+
+- Acceptance Criteria:
+  - when i hover over a message i created:
+    - [ ] A edit icon button appears 
+      - [ ] When clicked, the message is replaced with a pre-populated form with the message contents.
+      - [ ] The form has a "Cancel" and "Save" button
+        - [ ] When "Cancel" is clicked, the message appears in the channel container unchanged
+        - [ ] When I click "Save" the form is submitted 
+      - [ ] Upon submission, if invalid data is submitted, errors should be displayed for the user.
+      - [ ] Upon submission, if valid data is submitted, the form should be hidden, and the updated message appears in the channel container 
+        - [ ] The message is updated for all user views without reloading the page.
+      - [ ] Messages do not allow unauthorized Users to edit them 
+
+## Delete Messages
+
+- As a logged in User, I can delete my own Album...
 
   - so that I can remove my own content if I decide I'd like to
 
