@@ -29,10 +29,10 @@ table Users {
   id serial [pk]
   email varcharacter [not null, unique] //100
   hashedPassword varcharacter [not null] //255
-  username varcharacter [not null, unique] //50,no space
+  username varcharacter [not null, unique] //30
   title varcharacter [null] //100
   onlineStatus boolean [not null]
-  imageUrl varcharacter [not null]
+  imageUrl varcharacter [null]
 }
 
 
