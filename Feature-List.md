@@ -25,9 +25,7 @@
 * Users can update the details of a message they own
 * Users can delete a message they own
 * Users can view messages in a channel
-
-## Live Chat
-* Messages will be implemented with Socket.io
+* Messages will be implemented with Socket.io for live updates
 
 ## Channels Search and Subscription (BONUS)
 * Logged in Users can subscribe to an existing channel 
