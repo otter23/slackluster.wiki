@@ -147,6 +147,24 @@
     -   [ ] As a logged in User, I can click an 'edit channel' button
     -   [ ] The 'edit channel' button will display a form/modal where I can update channel details (name, location, image, bio)
 
+## Update Channels
+
+-   As a logged in User I update the details of a Channel i own...
+    - so I can customize the channel details to fit my and other user's needs
+
+-   Acceptance Criteria:
+   - When I hover over a channel I created:
+    - [ ] A edit icon button appears 
+      - [ ] When clicked, a pre-populated form/modal appears.
+      - [ ] The form has a "Cancel" and "Save" button
+        - [ ] When "Cancel" is clicked, the message appears in the channel container unchanged
+        - [ ] When I click "Save" the form is submitted 
+      - [ ] Upon submission, if invalid data is submitted, errors should be displayed for the user.
+      - [ ] Upon submission, if valid data is submitted, the form should be hidden, and the updated message appears in the channel container 
+        - [ ] The message is updated instantly for all user views without reloading the page.
+      - [ ] Messages do not allow unauthorized Users to edit them 
+
+
 ## Delete Channels
 
 -   As a logged in User I can delete my own channel...
@@ -219,8 +237,7 @@
   - When I hover over a message I created:
     - [ ] A delete icon button appears 
       - [ ] Messages created by other Users do not show a delete button
-      - [ ] When clicked, a form/modal pops up ted form with the message contents.
-    - [ ] After clicking delete, a pop-up form with "Cancel" and "Delete" buttons.
+    - [ ] After clicking delete, a form/modal displaying the message contents with "Cancel" and "Delete" buttons.
     - [ ] After clicking the "Cancel" button, the form closes, and the message is still in place.
     - [ ] After clicking the "Delete" button, the form closes, and the Message is deleted from the display
         - [ ] The channel display is updated instantly for all user views without reloading the page.
