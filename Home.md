@@ -6,7 +6,7 @@ Flack is a full-stack web application clone of slack.com. Flack allows users to 
 
 - Schema diagram for the Flack database
 
-## [[MVP Feature List|https://github.com/otter23/slackluster/wiki/MVP-Feature-List]]
+## [[Feature List|https://github.com/otter23/slackluster/wiki/MVP-Feature-List]]
 
 - List of features to meet the minimum viable product (MVP)
 
