@@ -1,6 +1,6 @@
-## Welcome to the slackluster wiki!
+## Welcome to the flack wiki!
 
-Slackluster is a full-stack web application clone of slack.com. Slackluster allows users to create and join channels and interact with other users in a live chat in the ch
+Flack is a full-stack web application clone of slack.com. Flack allows users to create and join channels and interact with other users in a live chat in channels they have subscribed to.  In the future users will be able to send direct messages to other users or groups of other users.
 
 
 
