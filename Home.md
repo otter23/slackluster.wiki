@@ -8,7 +8,8 @@ Slackluster is a full-stack web application clone of slack.com. Slackluster allo
 
 - Schema diagram for the Slackluster database
 
-## MVP Feature List
+## ## [[MVP Feature List|https://github.com/otter23/slackluster/wiki/3)-MVP-Feature-List]]
+
 
 - List of features to meet the minimum viable product (MVP)
 
