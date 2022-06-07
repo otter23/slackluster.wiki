@@ -26,7 +26,7 @@
 * Users can delete a message they own
 * Users can view messages in a channel
 
-## Live Chat (Bonus)
+## Live Chat
 * Messages will be implemented with Socket.io
 
 ## Channels Search and Subscription (BONUS)
