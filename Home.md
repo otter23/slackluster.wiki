@@ -13,7 +13,7 @@ Slackluster is a full-stack web application clone of slack.com. Slackluster allo
 
 - List of features to meet the minimum viable product (MVP)
 
-## User Stories
+## [[User Stories|https://github.com/otter23/slackluster/wiki/4)-User-Stories]]
 
 - Descriptions of how users will interact with the application along with acceptance criteria
 
