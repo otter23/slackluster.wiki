@@ -11,7 +11,8 @@ table Users {
   hashedPassword varcharacter [not null] //255
   username varcharacter [not null, unique] //30
   title varcharacter [null] //100
-  onlineStatus boolean [not null] //default true
+  state varcharacter [null] //100
+  status varcharacter [null] //100
   imageUrl text [null]
 }
 
